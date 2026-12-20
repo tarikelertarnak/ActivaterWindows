@@ -1872,3 +1872,5 @@ try {
         Remove-Item $script:WorkDir -Recurse -Force -ErrorAction SilentlyContinue
     }
 }
+
+// pair-extraordinaire collaboration marker
