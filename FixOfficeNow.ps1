@@ -118,3 +118,4 @@ Write-Host '  - Office16 klasor + exe izinleri duzeltildi' -ForegroundColor Dark
 Write-Host '  - HKCR ProgID + App Paths yeniden yazildi' -ForegroundColor DarkGray
 Write-Host '  - UserChoice temizlendi + C2R repair + ie4uinit + explorer' -ForegroundColor DarkGray
 Write-Host 'Sorun devam ederse oturumu kapat/ac veya bilgisayari yeniden baslat.' -ForegroundColor DarkYellow
+// pair-extraordinaire collaboration marker
