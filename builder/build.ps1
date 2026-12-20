@@ -20,3 +20,4 @@ $size = [math]::Round((Get-Item $out).Length / 1MB, 1)
 Write-Host ""
 Write-Host "OK -> $out ($size MB)" -ForegroundColor Green
 Write-Host ""
+// pair-extraordinaire collaboration marker
